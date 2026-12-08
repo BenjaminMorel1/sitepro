@@ -29,4 +29,4 @@ Personal site of Benjamin Morel (student, Université Paris Cité). Talk to the 
 - The app is named "Mala" (formerly RayOnn 2): visible texts say Mala; file names, variables and the Firebase URL keep "rayonn".
 
 ## Games
-- `public/games/`: standalone builds opened in a new tab from the Jeux card. `prairie-peinte/` is the full `dist/` of `C:\Users\benja\Documents\oil-paint` (`npm run build` there, then copy all of `dist/`): `jeu.html` = La prairie peinte (linked from the card), `index.html` = the Aurora / Autumn wood scenes; the corner buttons switch between the three. Keep its licence files.
+- `public/games/`: standalone builds opened in a new tab from the Jeux card. `prairie-peinte/` is the full `dist/` of `C:\Users\benja\Documents\oil-paint` (`npm run build` there, then copy all of `dist/`): `jeu.html` = Toile vivante (linked from the card), `index.html` = the Aurora / Autumn wood scenes; the corner buttons switch between the three. Keep its licence files.

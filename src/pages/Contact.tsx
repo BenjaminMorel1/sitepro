@@ -94,10 +94,10 @@ const STRINGS: Record<"fr" | "en", Strings> = {
       },
       {
         name: "Jeux",
-        place: "La prairie peinte · Chessmata · Balls Crush · Elden Ring",
+        place: "Toile vivante · Chessmata · Balls Crush · Elden Ring",
         role: "Projets personnels",
         description:
-          "Balls Crush : casse-briques jouable dans la page, avec combos, bonus et 3 niveaux de difficulté croissante. Elden Ring : action-RPG 3D avec combat à l'épée, roulade, verrouillage de cible et fioles de soin. La prairie peinte : exploration 3D peinte touche par touche comme une toile à l'huile. Chessmata : échecs 3D en ligne contre des amis ou des IA, avec classement Elo (version personnalisée du projet open source).",
+          "Balls Crush : casse-briques jouable dans la page, avec combos, bonus et 3 niveaux de difficulté croissante. Elden Ring : action-RPG 3D avec combat à l'épée, roulade, verrouillage de cible et fioles de soin. Toile vivante : exploration 3D peinte touche par touche comme une toile à l'huile. Chessmata : échecs 3D en ligne contre des amis ou des IA, avec classement Elo (version personnalisée du projet open source).",
         link: { label: "JOUER →", to: "/platform" },
       },
       {
@@ -175,10 +175,10 @@ const STRINGS: Record<"fr" | "en", Strings> = {
       },
       {
         name: "Games",
-        place: "The painted meadow · Chessmata · Balls Crush · Elden Ring",
+        place: "Living canvas · Chessmata · Balls Crush · Elden Ring",
         role: "Personal projects",
         description:
-          "Balls Crush: an in-page breakout game with combos, power-ups and 3 levels of rising difficulty. Elden Ring: a 3D action-RPG with sword combat, dodge rolls, target lock-on and healing flasks. The painted meadow: a 3D exploration painted stroke by stroke like an oil canvas. Chessmata: online 3D chess against friends or AI agents, with Elo ranking (a customised take on the open-source project).",
+          "Balls Crush: an in-page breakout game with combos, power-ups and 3 levels of rising difficulty. Elden Ring: a 3D action-RPG with sword combat, dodge rolls, target lock-on and healing flasks. Living canvas: a 3D exploration painted stroke by stroke like an oil canvas. Chessmata: online 3D chess against friends or AI agents, with Elo ranking (a customised take on the open-source project).",
         link: { label: "PLAY →", to: "/platform" },
       },
       {

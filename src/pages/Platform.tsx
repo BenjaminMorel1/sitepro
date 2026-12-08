@@ -49,7 +49,7 @@ const STRINGS = {
       },
       prairie: {
         tag: "exploration 3D · sur ordinateur et téléphone",
-        title: "La prairie peinte",
+        title: "Toile vivante",
         description:
           "une prairie en 3D peinte touche par touche, comme une toile à l'huile. trouve les lueurs, rallume les braseros avec le feu du dragon que tu chevauches, puis rejoins le cercle de pierres. deux autres tableaux à explorer : Aurora et Autumn wood.",
         cta: "jouer",
@@ -102,7 +102,7 @@ const STRINGS = {
       },
       prairie: {
         tag: "3D exploration · desktop and mobile",
-        title: "The painted meadow",
+        title: "Living canvas",
         description:
           "a 3D meadow painted stroke by stroke, like an oil canvas. find the glows, relight the braziers with the fire of the dragon you ride, then reach the stone circle. two more paintings to explore: Aurora and Autumn wood.",
         cta: "play",
@@ -178,7 +178,7 @@ const Platform = () => {
             </span>
           </button>
 
-          {/* carte « Jeux » : La prairie peinte (en premier), Chessmata, Balls Crush et Elden Ring regroupés */}
+          {/* carte « Jeux » : Toile vivante (en premier), Chessmata, Balls Crush et Elden Ring regroupés */}
           <div className="text-left rounded-3xl border border-[#141414]/10 dark:border-white/10 bg-[#f9fafe] dark:bg-neutral-900/40 p-8">
             <div className="h-40 rounded-2xl mb-6 flex items-center justify-center gap-6 text-6xl bg-gradient-to-br from-amber-400/20 via-rose-500/10 to-neutral-900">
               <span>{s.games.prairie.icon}</span>

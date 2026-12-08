@@ -56,7 +56,7 @@ const STRINGS: Record<
     gamesHeading: "Quatre jeux, jouables dans le navigateur.",
     games: [
       {
-        title: "La prairie peinte",
+        title: "Toile vivante",
         tag: "exploration 3D · sur ordinateur et téléphone",
         description: "Une prairie peinte touche par touche comme une toile à l'huile, un dragon à chevaucher, et deux autres tableaux : Aurora et Autumn wood.",
         image: shotPrairie,
@@ -106,7 +106,7 @@ const STRINGS: Record<
     gamesHeading: "Four games, playable in your browser.",
     games: [
       {
-        title: "The painted meadow",
+        title: "Living canvas",
         tag: "3D exploration · desktop and mobile",
         description: "A meadow painted stroke by stroke like an oil canvas, a dragon to ride, and two more paintings: Aurora and Autumn wood.",
         image: shotPrairie,

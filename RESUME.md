@@ -21,7 +21,7 @@
 | Page | Route | Contenu |
 |---|---|---|
 | Accueil | `/` | Vidéo de fond, titre animé « Explorer, créer, partager », phrase de présentation, statistiques |
-| Projets | `/platform` | Cartes Mala et Jeux : Balls Crush (dans la page), Elden Ring et La prairie peinte (`public/games/`) |
+| Projets | `/platform` | Cartes Mala et Jeux : Balls Crush (dans la page), Elden Ring et Toile vivante (`public/games/`) |
 | Mala | `/platform` → carte | Carrousel de 12 captures dans un cadre iPhone (`AppShowcase.tsx`), bouton « Ouvrir l'appli ↗ » vers https://rayonn-541fe.web.app/ |
 | Musique | `/music` | Playlist, pochettes, paroles synchronisées |
 | Animation | `/animation-2-1` | Film d'animation (version « paris-full ») |
